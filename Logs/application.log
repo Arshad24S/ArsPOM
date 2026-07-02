@@ -1,0 +1,15 @@
+2026-07-02 13:08:18.190 [main] INFO  com.orangehrm.utilities.LoggerManager - config.properties file loaded
+2026-07-02 13:08:18.208 [main] INFO  com.orangehrm.utilities.LoggerManager - config.properties file loaded
+2026-07-02 13:08:20.058 [main] INFO  com.orangehrm.utilities.LoggerManager - ChromeDriver instance created
+2026-07-02 13:08:26.105 [main] INFO  com.orangehrm.utilities.LoggerManager - Webdriver intitilized and browser maximized
+2026-07-02 13:08:26.106 [main] TRACE com.orangehrm.utilities.LoggerManager - Trace Message
+2026-07-02 13:08:26.106 [main] ERROR com.orangehrm.utilities.LoggerManager - error Message
+2026-07-02 13:08:26.109 [main] DEBUG com.orangehrm.utilities.LoggerManager - Debug message
+2026-07-02 13:08:26.110 [main] FATAL com.orangehrm.utilities.LoggerManager - fatal message
+2026-07-02 13:08:26.110 [main] WARN  com.orangehrm.utilities.LoggerManager - warn message
+2026-07-02 13:08:26.117 [main] INFO  com.orangehrm.utilities.LoggerManager - Webdriver instance is created.
+2026-07-02 13:08:26.247 [main] INFO  com.orangehrm.utilities.LoggerManager - value entered: admin
+2026-07-02 13:08:26.319 [main] INFO  com.orangehrm.utilities.LoggerManager - value entered: admin
+2026-07-02 13:08:26.390 [main] INFO  com.orangehrm.utilities.LoggerManager - click an element
+2026-07-02 13:08:27.743 [main] INFO  com.orangehrm.utilities.LoggerManager - Texts are not Matching:Invalid credentials not equals Invalid credentials1
+2026-07-02 13:08:27.931 [main] INFO  com.orangehrm.utilities.LoggerManager - WebDriver instance is closed.
